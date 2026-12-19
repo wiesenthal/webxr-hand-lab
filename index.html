@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WebXR Hand Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <header>
+          <small>HAND TRACKING &nbsp; / &nbsp; REPLAY</small>
+          <h1>WebXR Hand Lab</h1>
+        </header>
+        <div id="stage"></div>
+        <output id="status" aria-live="polite"></output>
+      </section>
+      <aside>
+        <h2>Try a gesture</h2>
+        <button id="grab">Replay grab</button
+        ><button id="turn">Replay turn</button><button id="reset">Reset</button>
+        <svg
+          viewBox="0 0 330 125"
+          role="img"
+          aria-label="Thumb and index fingertip meet. Two pinched pairs turn around the center."
+        >
+          <g stroke="#75dfc1" stroke-width="2" fill="none">
+            <path d="M19 83Q15 38 51 41L75 49M19 83Q65 105 74 60" />
+            <path d="M195 73L292 34" stroke-dasharray="4 5" />
+            <path d="M211 27Q250 2 282 24l-15 2m15-2-6-13" />
+          </g>
+          <g fill="#ffbb73">
+            <circle cx="75" cy="49" r="6" />
+            <circle cx="74" cy="60" r="6" />
+            <circle cx="195" cy="73" r="7" />
+            <circle cx="292" cy="34" r="7" />
+          </g>
+          <g fill="#c1cbdc" font-size="13">
+            <text x="16" y="118">One pinch</text>
+            <text x="192" y="118">Two pinches</text>
+          </g>
+        </svg>
+        <p>
+          Bring thumb and index finger together near the block to grab it. Open
+          your hand to let go. Pinch away from the block with both hands and
+          swing the line between them to turn it.
+        </p>
+        <h2>Use your own hands</h2>
+        <button id="enter" disabled>Checking WebXR…</button>
+        <p>
+          Replay uses generated points. Headset mode needs a secure context and
+          hand tracking.
+        </p>
+      </aside>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
